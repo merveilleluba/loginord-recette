@@ -1,0 +1,5 @@
+.vagrant/
+*.box
+*.log
+backup/*.sql
+backup/*.sql.gz
